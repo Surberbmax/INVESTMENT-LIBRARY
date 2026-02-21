@@ -1,0 +1,48 @@
+body{
+    background-image: url(daily\ news.jpeg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+header{
+    width: 90%;
+    height: 14%;
+    background-color: #0000ff16;
+    margin-left: 5%;
+    border-radius: 50px;
+    box-shadow: 5px 5px 8px black;
+}
+.logo{
+    /* background-color: aqua; */
+    width: 7%;
+    height: 11%;
+    position: absolute;
+    z-index: 4;
+    border-radius: 50px;
+    left: 7%;
+    top: 2.5%;
+}
+h1{
+    text-align: center;
+    color: rgb(111, 244, 2);
+}
+a{
+    text-decoration: none;
+    font-size: 20px;
+    color: white;
+}
+.link1{
+    margin-left: 22%;
+}
+.link2{
+    margin-left: 6%;
+}
+.link3{
+    margin-left: 6%;
+}
+.link4{
+    margin-left: 6%;
+}
+.link5{
+    margin-left: 6%;
+}
